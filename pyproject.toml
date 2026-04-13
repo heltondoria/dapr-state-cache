@@ -27,7 +27,7 @@ dev = [
     "pytest-cov>=7.0.0", # a plugin for pytest that generates coverage reports
     "radon>=5.1.0", # a tool for measuring code complexity and performance
     "ruff>=0.14.7", # a fast, opinionated Python code formatter
-    "vulture>=2.14", # open-source tool designed to find unused or "dead" code in Python 
+    "vulture>=2.16", # open-source tool designed to find unused or "dead" code in Python 
     "wily>=1.25.0", # a tool for measuring code complexity and performance
 ]
 
